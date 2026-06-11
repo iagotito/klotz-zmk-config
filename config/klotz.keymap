@@ -313,7 +313,7 @@
             // ┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
 
             bindings = <
-&kp F1  &kp F2   &kp F3   &kp F4   &trans  &bt BT_CLR  &bt BT_SEL 0  &bt BT_SEL 1  &trans  &to 5
+&kp F1  &kp F2   &kp F3   &kp F4   &trans  &bt BT_CLR  &bt BT_SEL 0  &bt BT_SEL 1  &to 8   &to 5
 &kp F5  &kp F6   &kp F7   &kp F8   &trans  &trans      &trans        &trans        &trans  &to 7
 &kp F9  &kp F10  &kp F11  &kp F12  &trans  &trans      &trans        &trans        &trans  &to 0
                           &trans   &trans  &none       &none
@@ -360,6 +360,15 @@
 &kp P   &trans  &trans  &trans  &trans  &kp Y      &kp N1     &kp N2  &kp N3  &kp N4
 &trans  &trans  &trans  &trans  &trans  &kp TAB    &kp Q      &kp W   &kp E   &kp R
 &kp B   &trans  &trans  &trans  &trans  &kp LSHFT  &kp A      &kp S   &kp D   &kp F
+                        &trans  &trans  &kp LCTRL  &kp SPACE
+            >;
+        };
+
+        game_wasd_center {
+            bindings = <
+&trans  &trans  &trans  &trans  &trans  &kp ESC    &kp Q      &kp I  &kp E  &kp R
+&trans  &trans  &trans  &trans  &trans  &kp TAB    &kp A      &kp W  &kp D  &kp F
+&trans  &trans  &trans  &trans  &trans  &kp LSHFT  &kp Z      &kp S  &kp D  &kp J
                         &trans  &trans  &kp LCTRL  &kp SPACE
             >;
         };
