@@ -105,25 +105,25 @@
         combo_reset_layer {
             bindings = <&to 0>;
             key-positions = <31 32>;
-            layers = <5 7 8>;
+            layers = <5>;
         };
 
         alt_lol_combo {
             bindings = <&kp LEFT_ALT>;
             key-positions = <33 32>;
-            layers = <7>;
+            layers = <5>;
         };
 
         shop_lol_combo {
             bindings = <&kp P>;
             key-positions = <5 15>;
-            layers = <7>;
+            layers = <5>;
         };
 
         base_lol_combo {
             bindings = <&kp B>;
             key-positions = <25 15>;
-            layers = <7>;
+            layers = <5>;
         };
     };
 
@@ -313,8 +313,8 @@
             // ┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
 
             bindings = <
-&kp F1  &kp F2   &kp F3   &kp F4   &trans  &bt BT_CLR  &bt BT_SEL 0  &bt BT_SEL 1  &to 8   &to 5
-&kp F5  &kp F6   &kp F7   &kp F8   &trans  &trans      &trans        &trans        &trans  &to 7
+&kp F1  &kp F2   &kp F3   &kp F4   &trans  &bt BT_CLR  &bt BT_SEL 0  &bt BT_SEL 1  &trans  &trans
+&kp F5  &kp F6   &kp F7   &kp F8   &trans  &trans      &trans        &trans        &trans  &to 5
 &kp F9  &kp F10  &kp F11  &kp F12  &trans  &trans      &trans        &trans        &trans  &to 0
                           &trans   &trans  &none       &none
             >;
@@ -337,38 +337,11 @@
                 <&inc_dec_kp PAGE_UP PAGE_DOWN>;
         };
 
-        game_layer_1 {
-            bindings = <
-&kp T  &kp Y  &kp U  &kp I   &kp O   &kp Q      &kp W      &kp E  &kp R  &kp LALT
-&kp G  &kp H  &kp J  &kp K   &kp L   &kp A      &kp S      &kp D  &kp F  &mo 6
-&kp B  &kp N  &kp M  &kp P   &kp N0  &kp Z      &kp X      &kp C  &kp V  &kp LCTRL
-                     &trans  &trans  &kp LSHFT  &kp SPACE
-            >;
-        };
-
-        game_layer_2 {
-            bindings = <
-&trans  &trans  &trans  &trans  &trans  &kp ESC  &kp N1  &kp N2  &kp N3  &trans
-&trans  &trans  &trans  &trans  &trans  &kp TAB  &kp N4  &kp N5  &kp N6  &trans
-&trans  &trans  &trans  &trans  &trans  &trans   &kp N7  &kp N8  &kp N9  &trans
-                        &trans  &trans  &trans   &trans
-            >;
-        };
-
         lol {
             bindings = <
 &kp P   &trans  &trans  &trans  &trans  &kp Y      &kp N1     &kp N2  &kp N3  &kp N4
 &trans  &trans  &trans  &trans  &trans  &kp TAB    &kp Q      &kp W   &kp E   &kp R
 &kp B   &trans  &trans  &trans  &trans  &kp LSHFT  &kp A      &kp S   &kp D   &kp F
-                        &trans  &trans  &kp LCTRL  &kp SPACE
-            >;
-        };
-
-        game_wasd_center {
-            bindings = <
-&trans  &trans  &trans  &trans  &trans  &kp ESC    &kp Q      &kp I  &kp E  &kp R
-&trans  &trans  &trans  &trans  &trans  &kp TAB    &kp A      &kp W  &kp D  &kp F
-&trans  &trans  &trans  &trans  &trans  &kp LSHFT  &kp Z      &kp S  &kp D  &kp J
                         &trans  &trans  &kp LCTRL  &kp SPACE
             >;
         };
